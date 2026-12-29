@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "Python Developer", "required_skills": ["React", "Scikit-learn", "python "], "preferred_skills": ["TensorFlow", "PYTHON"], "created_at": "2025-05-13T00:00:00"}
+{"job_id": "J002", "title": "Backend Developer", "required_skills": ["Excel", "Machine Learning", "Scikit-learn"], "preferred_skills": ["Pandas", "React"], "created_at": "2025-02-27T00:00:00"}
+{"job_id": "J003", "title": "Machine Learning Engineer", "required_skills": ["Scikit-learn", "Excel", "PYTHON"], "preferred_skills": ["Machine Learning", "sql "], "created_at": "2025-06-12T00:00:00"}
+{"job_id": "J004", "title": "Python Developer", "required_skills": ["sql ", "Excel", "PYTHON"], "preferred_skills": ["NodeJS", "React"], "created_at": "2025-02-13T00:00:00"}
+{"job_id": "J005", "title": "Data Scientist", "required_skills": ["Machine Learning", "Node.js", "python "], "preferred_skills": ["Scikit-learn", "Data Analysis"], "created_at": "2025-01-08T00:00:00"}
+{"job_id": "J006", "title": "Data Analyst", "required_skills": ["python ", "Power BI", "Pandas"], "preferred_skills": ["TensorFlow", "JavaScript"], "created_at": "2025-04-17T00:00:00"}
+{"job_id": "J007", "title": "BI Analyst", "required_skills": ["TensorFlow", "Excel", "Scikit-learn"], "preferred_skills": ["NumPy", "SQL"], "created_at": "2025-06-25T00:00:00"}
+{"job_id": "J008", "title": "Junior Data Scientist", "required_skills": ["Excel", "FastAPI", "PYTHON"], "preferred_skills": ["React", "Python"], "created_at": "2025-02-10T00:00:00"}
+{"job_id": "J009", "title": "Python Developer", "required_skills": ["React", "TensorFlow", "FastAPI"], "preferred_skills": ["SQL", "Machine Learning"], "created_at": "2025-06-05T00:00:00"}
+{"job_id": "J010", "title": "Data Scientist", "required_skills": ["Node.js", "Data Analysis", "NodeJS"], "preferred_skills": ["Pandas", "PYTHON"], "created_at": "2025-04-05T00:00:00"}
+{"job_id": "J011", "title": "AI Engineer", "required_skills": ["Node.js", "NumPy", "FastAPI"], "preferred_skills": ["python ", "sql "], "created_at": "2025-04-26T00:00:00"}
+{"job_id": "J012", "title": "BI Analyst", "required_skills": ["sql ", "SQL", "python "], "preferred_skills": ["NumPy", "Excel"], "created_at": "2025-06-07T00:00:00"}
+{"job_id": "J013", "title": "AI Engineer", "required_skills": ["NumPy", "Machine Learning", "Node.js"], "preferred_skills": ["Data Analysis", "JavaScript"], "created_at": "2025-03-22T00:00:00"}
+{"job_id": "J014", "title": "Data Analyst", "required_skills": ["Machine Learning", "TensorFlow", "FastAPI"], "preferred_skills": ["Power BI", "sql "], "created_at": "2025-05-08T00:00:00"}
+{"job_id": "J015", "title": "Backend Developer", "required_skills": ["PYTHON", "JavaScript", "FastAPI"], "preferred_skills": ["sql ", "Data Analysis"], "created_at": "2025-05-30T00:00:00"}
+{"job_id": "J016", "title": "Junior Data Scientist", "required_skills": ["python ", "Data Analysis", "Excel"], "preferred_skills": ["Power BI", "NodeJS"], "created_at": "2025-06-17T00:00:00"}
+{"job_id": "J017", "title": "Backend Developer", "required_skills": ["Excel", "Python", "SQL"], "preferred_skills": ["Power BI", "sql "], "created_at": "2025-03-09T00:00:00"}
+{"job_id": "J018", "title": "AI Engineer", "required_skills": ["JavaScript", "NodeJS", "python "], "preferred_skills": ["NumPy", "Python"], "created_at": "2025-05-26T00:00:00"}
+{"job_id": "J019", "title": "Machine Learning Engineer", "required_skills": ["NodeJS", "Excel", "PYTHON"], "preferred_skills": ["NumPy", "Node.js"], "created_at": "2025-04-26T00:00:00"}
+{"job_id": "J020", "title": "Backend Developer", "required_skills": ["SQL", "sql ", "Data Analysis"], "preferred_skills": ["Power BI", "NumPy"], "created_at": "2025-03-28T00:00:00"}
+{"job_id": "J021", "title": "Data Analyst", "required_skills": ["sql ", "Pandas", "JavaScript"], "preferred_skills": ["Node.js", "Python"], "created_at": "2025-01-12T00:00:00"}
+{"job_id": "J022", "title": "Python Developer", "required_skills": ["sql ", "Node.js", "TensorFlow"], "preferred_skills": ["Excel", "Power BI"], "created_at": "2025-02-08T00:00:00"}
+{"job_id": "J023", "title": "Backend Developer", "required_skills": ["Node.js", "Data Analysis", "Machine Learning"], "preferred_skills": ["NumPy", "NodeJS"], "created_at": "2025-03-18T00:00:00"}
+{"job_id": "J024", "title": "Junior Data Scientist", "required_skills": ["Scikit-learn", "Data Analysis", "TensorFlow"], "preferred_skills": ["NodeJS", "Excel"], "created_at": "2025-03-18T00:00:00"}
+{"job_id": "J025", "title": "Machine Learning Engineer", "required_skills": ["Python", "NodeJS", "Node.js"], "preferred_skills": ["React", "PYTHON"], "created_at": "2025-04-17T00:00:00"}
+{"job_id": "J026", "title": "AI Engineer", "required_skills": ["Python", "TensorFlow", "Power BI"], "preferred_skills": ["JavaScript", "FastAPI"], "created_at": "2025-05-29T00:00:00"}
+{"job_id": "J027", "title": "BI Analyst", "required_skills": ["python ", "TensorFlow", "Machine Learning"], "preferred_skills": ["Node.js", "JavaScript"], "created_at": "2025-06-08T00:00:00"}
+{"job_id": "J028", "title": "AI Engineer", "required_skills": ["sql ", "NumPy", "python "], "preferred_skills": ["JavaScript", "FastAPI"], "created_at": "2025-01-29T00:00:00"}
+{"job_id": "J029", "title": "AI Engineer", "required_skills": ["Python", "FastAPI", "Node.js"], "preferred_skills": ["NumPy", "SQL"], "created_at": "2025-04-16T00:00:00"}
+{"job_id": "J030", "title": "Python Developer", "required_skills": ["React", "Scikit-learn", "TensorFlow"], "preferred_skills": ["FastAPI", "Data Analysis"], "created_at": "2025-01-16T00:00:00"}
+{"job_id": "J031", "title": "BI Analyst", "required_skills": ["Scikit-learn", "Pandas", "Node.js"], "preferred_skills": ["JavaScript", "Power BI"], "created_at": "2025-05-15T00:00:00"}
+{"job_id": "J032", "title": "Backend Developer", "required_skills": ["Node.js", "Machine Learning", "FastAPI"], "preferred_skills": ["Data Analysis", "Excel"], "created_at": "2025-03-29T00:00:00"}
+{"job_id": "J033", "title": "Machine Learning Engineer", "required_skills": ["Power BI", "TensorFlow", "Pandas"], "preferred_skills": ["SQL", "sql "], "created_at": "2025-05-23T00:00:00"}
+{"job_id": "J034", "title": "Junior Data Scientist", "required_skills": ["NumPy", "Excel", "Scikit-learn"], "preferred_skills": ["React", "SQL"], "created_at": "2025-06-26T00:00:00"}
+{"job_id": "J035", "title": "Machine Learning Engineer", "required_skills": ["Node.js", "TensorFlow", "NodeJS"], "preferred_skills": ["Power BI", "FastAPI"], "created_at": "2025-03-12T00:00:00"}
+{"job_id": "J036", "title": "Machine Learning Engineer", "required_skills": ["SQL", "JavaScript", "Scikit-learn"], "preferred_skills": ["TensorFlow", "Pandas"], "created_at": "2025-02-07T00:00:00"}
+{"job_id": "J037", "title": "Machine Learning Engineer", "required_skills": ["python ", "Excel", "PYTHON"], "preferred_skills": ["NumPy", "Node.js"], "created_at": "2025-06-17T00:00:00"}
+{"job_id": "J038", "title": "Machine Learning Engineer", "required_skills": ["TensorFlow", "Pandas", "Scikit-learn"], "preferred_skills": ["FastAPI", "Excel"], "created_at": "2025-03-11T00:00:00"}
+{"job_id": "J039", "title": "AI Engineer", "required_skills": ["sql ", "SQL", "NumPy"], "preferred_skills": ["Machine Learning", "Python"], "created_at": "2025-06-21T00:00:00"}
+{"job_id": "J040", "title": "Data Scientist", "required_skills": ["NumPy", "python ", "SQL"], "preferred_skills": ["Excel", "Power BI"], "created_at": "2025-05-01T00:00:00"}
+{"job_id": "J041", "title": "Junior Data Scientist", "required_skills": ["sql ", "Python", "Machine Learning"], "preferred_skills": ["Excel", "React"], "created_at": "2025-05-02T00:00:00"}
+{"job_id": "J042", "title": "Data Scientist", "required_skills": ["Pandas", "Excel", "Node.js"], "preferred_skills": ["sql ", "React"], "created_at": "2025-01-16T00:00:00"}
+{"job_id": "J043", "title": "Data Analyst", "required_skills": ["NumPy", "python ", "Machine Learning"], "preferred_skills": ["Excel", "Scikit-learn"], "created_at": "2025-02-15T00:00:00"}
+{"job_id": "J044", "title": "Data Analyst", "required_skills": ["JavaScript", "TensorFlow", "Machine Learning"], "preferred_skills": ["Data Analysis", "React"], "created_at": "2025-03-16T00:00:00"}
+{"job_id": "J045", "title": "Junior Data Scientist", "required_skills": ["Python", "Excel", "SQL"], "preferred_skills": ["Data Analysis", "NumPy"], "created_at": "2025-03-14T00:00:00"}
+{"job_id": "J046", "title": "Junior Data Scientist", "required_skills": ["Data Analysis", "Scikit-learn", "TensorFlow"], "preferred_skills": ["FastAPI", "PYTHON"], "created_at": "2025-05-10T00:00:00"}
+{"job_id": "J047", "title": "Machine Learning Engineer", "required_skills": ["Power BI", "Pandas", "SQL"], "preferred_skills": ["NumPy", "PYTHON"], "created_at": "2025-04-28T00:00:00"}
+{"job_id": "J048", "title": "AI Engineer", "required_skills": ["Machine Learning", "Python", "Node.js"], "preferred_skills": ["TensorFlow", "Pandas"], "created_at": "2025-05-26T00:00:00"}
+{"job_id": "J049", "title": "BI Analyst", "required_skills": ["Machine Learning", "JavaScript", "React"], "preferred_skills": ["Excel", "Pandas"], "created_at": "2025-01-23T00:00:00"}
+{"job_id": "J050", "title": "Data Analyst", "required_skills": ["SQL", "Machine Learning", "sql "], "preferred_skills": ["Node.js", "Power BI"], "created_at": "2025-03-05T00:00:00"}
+{"job_id": "J051", "title": "Backend Developer", "required_skills": ["Power BI", "JavaScript", "NumPy"], "preferred_skills": ["Excel", "TensorFlow"], "created_at": "2025-03-10T00:00:00"}
+{"job_id": "J052", "title": "AI Engineer", "required_skills": ["Excel", "Python", "Power BI"], "preferred_skills": ["React", "Pandas"], "created_at": "2025-06-27T00:00:00"}
+{"job_id": "J053", "title": "Machine Learning Engineer", "required_skills": ["python ", "SQL", "FastAPI"], "preferred_skills": ["Pandas", "sql "], "created_at": "2025-04-14T00:00:00"}
+{"job_id": "J054", "title": "Python Developer", "required_skills": ["SQL", "Excel", "NodeJS"], "preferred_skills": ["JavaScript", "sql "], "created_at": "2025-02-26T00:00:00"}
+{"job_id": "J055", "title": "BI Analyst", "required_skills": ["TensorFlow", "sql ", "FastAPI"], "preferred_skills": ["JavaScript", "Node.js"], "created_at": "2025-04-06T00:00:00"}
+{"job_id": "J056", "title": "Data Scientist", "required_skills": ["Data Analysis", "TensorFlow", "Pandas"], "preferred_skills": ["React", "SQL"], "created_at": "2025-06-24T00:00:00"}
+{"job_id": "J057", "title": "Data Analyst", "required_skills": ["Scikit-learn", "FastAPI", "NodeJS"], "preferred_skills": ["python ", "Excel"], "created_at": "2025-01-29T00:00:00"}
+{"job_id": "J058", "title": "Python Developer", "required_skills": ["Data Analysis", "Scikit-learn", "Pandas"], "preferred_skills": ["Node.js", "Excel"], "created_at": "2025-02-08T00:00:00"}
+{"job_id": "J059", "title": "Junior Data Scientist", "required_skills": ["Node.js", "Scikit-learn", "FastAPI"], "preferred_skills": ["python ", "NodeJS"], "created_at": "2025-02-22T00:00:00"}
+{"job_id": "J060", "title": "Python Developer", "required_skills": ["PYTHON", "Scikit-learn", "FastAPI"], "preferred_skills": ["React", "Python"], "created_at": "2025-04-27T00:00:00"}
